@@ -18,6 +18,7 @@ export class App {
       ? '¡Angular 20 es genial!' 
       : 'Mi primera aplicación Angular';
     this.contador++;
+
   }
   onContadorCambio(nuevoValor: number) {
     this.totalClicks++;
